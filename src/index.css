@@ -1,0 +1,11 @@
+:root{--bg:#f6f7fb;--panel:#ffffff;--muted:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:var(--bg);color:#111}
+.app {padding:18px}
+.header{display:flex;align-items:center;justify-content:space-between}
+.toolbar{display:flex;gap:8px;align-items:center}
+.canvas-wrap{margin-top:12px;border-radius:8px;background:var(--panel);padding:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+button{padding:8px 12px;border-radius:8px;border:1px solid #e6e9ee;background:white;cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}
+.controls{display:flex;gap:8px;align-items:center}
+small.note{color:var(--muted)}
