@@ -1,52 +1,24 @@
-import React from "react";
-import { FaArrowRotateLeft } from "react-icons/fa6";
+    ____________________________________ITBUSINESSWIRE________________________________________________________________________
 
-const Signup = () => {
-  return (
-    <div className="h-[100vh] flex items-center justify-center px-5 lg:px-0">
-      <div className="max-w-screen-xl bg-white border shadow sm:rounded-lg flex justify-center flex-1">
-        {/* Keep same width on all screens */}
-        <div className="w-full max-w-lg p-6 sm:p-12">
-          <div className="flex flex-col items-center">
-            <div className="w-full flex-1 mt-8">
-              <div className="w-full flex flex-col gap-6">
-                {/* Heading in one line */}
-                <h1 style={{fontSize:"1.2em"}}className="text-center text-black-900">
-                  Sign up witor Login
-                </h1>
+ 1.Dashboard template (Backend UI)
+ 
+ 1.1 Login Page field- Email,Password (using localstorage token)
+ 1.2 Register Page field- Name,Email,EmpID,Password
+ 1.3 For Master we have to create filter which is- Industry Type and Content type(for now we can use static data as we in the ui)
+     but it should be come from the backend
+ 1.4 in the dashboard there is one sidebar for master and resource creation.
+ 1.5 In the resource creation there are fields
+     a.Title
+     b.Description
+     c.dropdown for the content type and industry type
+     d.image upload functionality like image banner
+     e.download now input box where user put the link when we select the resource then it will be redirect to that link.
+     f.Make resouce creation feature with all crud operation.
+     g.For now we can hold the master crud operation if more time then we can create.
 
-                {/* Sign up with Google input with icon */}
-                <div className="flex items-center w-full px-5 py-3 rounded-lg font-medium bg-black-100 border border-gray-200 text-gray-700 focus-within:border-gray-400 focus-within:bg-white">
-                  <FaArrowRotateLeft className="text-black-900 mr-3 text-lg" />
-                  <input
-                    type="text"
-                    className="flex-1 bg-transparent focus:outline-none text-sm placeholder-gray-500"
-                    placeholder="Sign up with Google"
-                  />
-                </div>
 
-                {/* Already have an account input */}
-                <input
-                  className="w-full px-5 py-3 rounded-lg font-medium bg-black-100 border border-gray-200 placeholder-gray-500 text-sm focus:outline-none focus:border-gray-400 focus:bg-white"
-                  type="text"
-                  placeholder="Already have an account?"
-                />
+ 2.UI Part of the ITBusinessWire
 
-                {/* Bottom text */}
-                <p className="mt-6 text-xs text-black-600 text-center">
-                  Already have an account?{" "}
-                  <a href="">
-                    <span className="text-black-900 font-semibold underline">Log in</span>
-                  </a>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export default Signup;
-
+ 2.1 Keep footer as static for now if more time then we can create that particular page.
+ 2.2 for now we can only create page for Home,About and Contact Page.
+ 2.3 UI Link- https://www.itbusinesswire.com/
